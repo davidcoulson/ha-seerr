@@ -96,7 +96,7 @@
     },
     "reload_code": {
       "name": "Reload code",
-      "description": "Load this integration\'s Python files from disk again, without restarting Home Assistant."
+      "description": "Load this integration's Python files from disk again, without restarting Home Assistant."
     }
   },
   "exceptions": {
