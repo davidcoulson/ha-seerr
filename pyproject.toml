@@ -17,6 +17,7 @@ addopts = "--cov=custom_components.seerr --cov-report=term-missing --cov-fail-un
 [tool.coverage.run]
 branch = true
 source = ["custom_components/seerr"]
+omit = ["custom_components/seerr/hot_reload.py"]  # shared file, tested in ha-hot-reload
 
 [tool.coverage.report]
 show_missing = true
